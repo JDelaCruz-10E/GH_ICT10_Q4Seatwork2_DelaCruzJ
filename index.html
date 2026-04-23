@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>My Classmates</title>
+</head>
+<body>
+    <h1>GR10 Classmates</h1>
+    <div>
+        <div>
+            <input type="text" id="classmate1" placeholder="Name">
+        </div>
+
+        <div>
+            <input type="text" id="section" placeholder="Section">
+        </div>
+
+        <div>
+            <input type="text" id="subject" placeholder="Favorite subject">
+        </div>
+
+        <div>
+            <input type="button" py-click="add" class="btn btn-primary" value="Add Classmate">
+            <input type="button" py-click="show" class="btn btn-primary" value="Show List">
+        </div>
+    </div>
+    <div class="mb-3">
+        <h3>List of Classmates</h3>
+        <div id="output"></div>
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
